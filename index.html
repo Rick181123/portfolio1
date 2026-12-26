@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghulam Asghar — Web Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .portrait-backdrop {
+            width: 340px !important;
+            height: 390px !important;
+            padding: 0 !important;
+            display: block !important;
+            overflow: hidden !important;
+            border-radius: 24px !important;
+            border: 2px solid rgba(129, 140, 248, 0.5) !important;
+            box-shadow: 0 25px 60px rgba(99, 102, 241, 0.35) !important;
+        }
+        .hero-photo {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            object-position: center 15% !important;
+            border-radius: 0 !important;
+            display: block !important;
+        }
+        .t-icon svg, .stat-icon svg, .skill-head svg, .social-row svg {
+            width: 20px;
+            height: 20px;
+            display: block;
+        }
+        .skill-head > span:first-child {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span> AsgharDev
+            </a>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#contact" class="btn-hire">Hire Me &#8599;</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="sub-tag">I'M A FULL-STACK WEB DEVELOPER</span>
+                <h1>Hi, I'm <span class="text-purple">Ghulam Asghar</span><br>I build things for the web.</h1>
+                <p class="hero-desc">
+                    I'm a passionate web developer specializing in building fast, scalable PHP &amp; MySQL platforms, B2B product catalogues, and modern responsive interfaces.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary">View My Work &#8599;</a>
+                    <a href="https://wa.me" target="_blank" class="btn-dark">WhatsApp Me &#8599;</a>
+                </div>
+
+                <div class="tech-strip">
+                    <span class="tech-label">TECHNOLOGIES I WORK WITH</span>
+                    <div class="tech-icons">
+                        <!-- HTML5 -->
+                        <div class="t-icon" title="HTML5">
+                            <svg viewBox="0 0 24 24" fill="#E34F26"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+                        </div>
+                        <!-- CSS3 -->
+                        <div class="t-icon" title="CSS3">
+                            <svg viewBox="0 0 24 24" fill="#1572B6"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+                        </div>
+                        <!-- JavaScript -->
+                        <div class="t-icon" title="JavaScript">
+                            <svg viewBox="0 0 24 24" fill="#F7DF1E"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.603-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+                        </div>
+                        <!-- PHP 8 -->
+                        <div class="t-icon" title="PHP 8">
+                            <svg viewBox="0 0 24 24" fill="#777BB4"><path d="M12 5.5C5.373 5.5 0 8.41 0 12s5.373 6.5 12 6.5 12-2.91 12-6.5-5.373-6.5-12-6.5zm-4.96 8.35H5.56l.36-1.84H4.6l-.36 1.84H2.76l1.04-5.34h1.48l-.32 1.64h1.32l.32-1.64h1.48l-1.04 5.34zm4.83-1.5c-.26.98-1.05 1.5-2.16 1.5H8.3l1.04-5.34h1.95c1.18 0 1.86.6 1.65 1.68l-.24 1.22c-.12.6-.44.94-.83.94zm5.98 1.5h-1.48l.36-1.84h-1.32l-.36 1.84h-1.48l1.04-5.34h1.48l-.32 1.64h1.32l.32-1.64h1.48l-1.04 5.34z"/></svg>
+                        </div>
+                        <!-- MySQL -->
+                        <div class="t-icon" title="MySQL">
+                            <svg viewBox="0 0 24 24" fill="#4479A1"><path d="M12 2C6.48 2 2 4.02 2 6.5v11C2 19.98 6.48 22 12 22s10-2.02 10-4.5v-11C22 4.02 17.52 2 12 2zm0 2c4.42 0 8 1.34 8 3s-3.58 3-8 3-8-1.34-8-3 3.58-3 8-3zm0 16c-4.42 0-8-1.34-8-3v-2.23c1.61 1.07 4.58 1.73 8 1.73s6.39-.66 8-1.73V17c0 1.66-3.58 3-8 3zm0-5c-4.42 0-8-1.34-8-3V9.77c1.61 1.07 4.58 1.73 8 1.73s6.39-.66 8-1.73V12c0 1.66-3.58 3-8 3z"/></svg>
+                        </div>
+                        <!-- Bootstrap -->
+                        <div class="t-icon" title="Bootstrap">
+                            <svg viewBox="0 0 24 24" fill="#7952B3"><path d="M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"/></svg>
+                        </div>
+                        <!-- Git -->
+                        <div class="t-icon" title="Git">
+                            <svg viewBox="0 0 24 24" fill="#F05032"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Hero Visual -->
+            <div class="hero-visual">
+                <div class="portrait-backdrop">
+                    <img src="images/profile.jpg" alt="Ghulam Asghar" class="hero-photo">
+                </div>
+
+                <!-- Floating Code Card -->
+                <div class="floating-code">
+                    <div class="code-top">&lt;/&gt; Code</div>
+                    <pre><code><span class="c-kw">const</span> <span class="c-var">developer</span> = {
+  name: <span class="c-str">"Ghulam Asghar"</span>,
+  skills: [<span class="c-str">"PHP"</span>, <span class="c-str">"MySQL"</span>,
+           <span class="c-str">"JavaScript"</span>, <span class="c-str">"CSS"</span>],
+  passion: <span class="c-str">"Building scalable
+            web systems"</span>
+};</code></pre>
+                </div>
+
+                <!-- Decorative Curved Arrow -->
+                <svg class="curved-arrow" viewBox="0 0 100 100" fill="none">
+                    <path d="M80 15 C 30 20, 20 65, 65 82" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M56 74 L 67 83 L 54 88" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section + 4 Stat Cards -->
+    <section id="about" class="section">
+        <div class="container about-grid">
+            <div class="about-text">
+                <span class="sub-tag">ABOUT ME</span>
+                <h2>I'm passionate about creating digital solutions</h2>
+                <p>
+                    With hands-on experience in full-stack web development, I help businesses bring their products and workflows online through clean, efficient PHP backends and user-friendly interfaces.
+                </p>
+                <a href="#projects" class="btn-dark">Explore My Projects &#8594;</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </div>
+                    <div>
+                        <h3>2+</h3>
+                        <span>Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <div>
+                        <h3>1,100+</h3>
+                        <span>SKUs Engineered</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </div>
+                    <div>
+                        <h3>15+</h3>
+                        <span>Web Builds</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                    </div>
+                    <div>
+                        <h3>100%</h3>
+                        <span>Custom Clean Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Progress Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-center">
+                <span class="sub-tag">MY SKILLS</span>
+                <h2>Technologies I Master</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#E34F26"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg> HTML5</span>
+                        <span class="pct">95%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#777BB4"><path d="M12 5.5C5.373 5.5 0 8.41 0 12s5.373 6.5 12 6.5 12-2.91 12-6.5-5.373-6.5-12-6.5zm-4.96 8.35H5.56l.36-1.84H4.6l-.36 1.84H2.76l1.04-5.34h1.48l-.32 1.64h1.32l.32-1.64h1.48l-1.04 5.34zm4.83-1.5c-.26.98-1.05 1.5-2.16 1.5H8.3l1.04-5.34h1.95c1.18 0 1.86.6 1.65 1.68l-.24 1.22c-.12.6-.44.94-.83.94zm5.98 1.5h-1.48l.36-1.84h-1.32l-.36 1.84h-1.48l1.04-5.34h1.48l-.32 1.64h1.32l.32-1.64h1.48l-1.04 5.34z"/></svg> PHP 8</span>
+                        <span class="pct">90%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#4479A1"><path d="M12 2C6.48 2 2 4.02 2 6.5v11C2 19.98 6.48 22 12 22s10-2.02 10-4.5v-11C22 4.02 17.52 2 12 2zm0 2c4.42 0 8 1.34 8 3s-3.58 3-8 3-8-1.34-8-3 3.58-3 8-3zm0 16c-4.42 0-8-1.34-8-3v-2.23c1.61 1.07 4.58 1.73 8 1.73s6.39-.66 8-1.73V17c0 1.66-3.58 3-8 3zm0-5c-4.42 0-8-1.34-8-3V9.77c1.61 1.07 4.58 1.73 8 1.73s6.39-.66 8-1.73V12c0 1.66-3.58 3-8 3z"/></svg> MySQL</span>
+                        <span class="pct">88%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 88%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#1572B6"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg> CSS3</span>
+                        <span class="pct">92%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 92%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#7952B3"><path d="M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"/></svg> Bootstrap</span>
+                        <span class="pct">85%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Dynamic PDF Gen</span>
+                        <span class="pct">90%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#F7DF1E"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.603-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg> JavaScript</span>
+                        <span class="pct">85%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> Technical SEO</span>
+                        <span class="pct">85%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-head">
+                        <span><svg viewBox="0 0 24 24" fill="#F05032"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg> Git &amp; Deployment</span>
+                        <span class="pct">82%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width: 82%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-center">
+                <span class="sub-tag">FEATURED PROJECTS</span>
+                <h2>Some of My Recent Work</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Card 01 -->
+                <div class="project-card">
+                    <div class="project-thumb thumb-1">
+                        <span class="num-badge">01</span>
+                        <div class="mini-ui">
+                            <div class="mini-nav">NITRO MEDICARE</div>
+                            <div class="mini-hero">1,118+ Surgical &amp; Dental SKUs</div>
+                            <div class="mini-boxes"><span></span><span></span><span></span></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Nitro Medicare Platform</h3>
+                        <p>Full-stack B2B medical catalogue with inquiry basket, WhatsApp RFQs &amp; custom CMS.</p>
+                        <a href="#contact" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 02 -->
+                <div class="project-card">
+                    <div class="project-thumb thumb-2">
+                        <span class="num-badge">02</span>
+                        <div class="mini-ui light-ui">
+                            <div class="mini-nav">A4 PDF ENGINE</div>
+                            <div class="mini-hero">Automated Print Catalogue</div>
+                            <div class="mini-boxes"><span></span><span></span><span></span></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Dynamic PDF Catalogue System</h3>
+                        <p>PHP-powered A4 PDF generator with categorized tables, cover pages &amp; live A–Z index.</p>
+                        <a href="#contact" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 03 -->
+                <div class="project-card">
+                    <div class="project-thumb thumb-3">
+                        <span class="num-badge">03</span>
+                        <div class="mini-ui">
+                            <div class="mini-nav">INVENTORY &amp; DATA</div>
+                            <div class="mini-hero">SKU Management Suite</div>
+                            <div class="mini-boxes"><span></span><span></span><span></span></div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Data &amp; Catalogue Dashboard</h3>
+                        <p>Structured product database with instant search filters, admin CRUD &amp; XML sitemaps.</p>
+                        <a href="#contact" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="footer-section">
+        <div class="container footer-grid">
+            <div class="footer-cta">
+                <span class="sub-tag">LET'S WORK TOGETHER</span>
+                <h2>Have a project in mind?</h2>
+                <p>I'm always open to discussing new projects and opportunities. Let's create something amazing together!</p>
+
+                <form class="mini-form" onsubmit="sendWhatsAppMsg(event)">
+                    <input type="text" id="senderName" placeholder="Your Name" required>
+                    <input type="email" id="senderEmail" placeholder="Your Email" required>
+                    <textarea id="senderMsg" rows="2" placeholder="Project details..." required></textarea>
+                    <button type="submit" class="btn-primary">Send via WhatsApp &#8599;</button>
+                </form>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-mark">&ldquo;</div>
+                <p>Ghulam Asghar is a dedicated developer who delivers clean, well-structured systems on time. His attention to detail in building complex product catalogues is outstanding.</p>
+                <div class="quote-author">
+                    <div class="author-avatar">NM</div>
+                    <div>
+                        <strong>Nitro Medicare Team</strong>
+                        <span>B2B Medical Instruments</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="follow-col">
+                <span class="sub-tag">FOLLOW ME</span>
+                <div class="social-row">
+                    <a href="#" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                    </a>
+                    <a href="mailto:ghulamasgharjutt1245@gmail.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </a>
+                </div>
+                <div class="contact-links">
+                    <p>&#9993; ghulamasgharjutt1245@gmail.com</p>
+                    <p>&#9742; +92 326 6470577</p>
+                    <p>&#128205; Gujranwala, Pakistan</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container bottom-bar">
+            <span>&copy; 2026 Ghulam Asghar. All rights reserved.</span>
+            <span>Made with &#10084; by Ghulam Asghar</span>
+        </div>
+    </footer>
+
+    <script>
+        function sendWhatsAppMsg(e) {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value;
+            const email = document.getElementById('senderEmail').value;
+            const msg = document.getElementById('senderMsg').value;
+            const text = `Hi Ghulam Asghar!%0A*Name:* ${encodeURIComponent(name)}%0A*Email:* ${encodeURIComponent(email)}%0A*Project:* ${encodeURIComponent(msg)}`;
+            window.open(`https://wa.me{text}`, '_blank');
+        }
+    </script>
+</body>
+</html>
